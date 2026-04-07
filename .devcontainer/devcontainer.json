@@ -6,7 +6,7 @@
 "extensions": [
     "ecmel.vscode-html-css",
     "esbenp.prettier-vscode",
-    "dba"
+    
 ]
 }    
 }
